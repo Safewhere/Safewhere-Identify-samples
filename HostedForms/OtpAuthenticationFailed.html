@@ -16,6 +16,11 @@
             {{ Resources.OtpResources.OtpAuthenticationFailedView_Content  | Escape }}
         </div>
         <br/>
+        {% if ReturnToLoginSelectorLink != empty %}
+        <div class="text-center text-danger">
+            {{ ReturnToLoginSelectorLink }}
+        </div>
+        {% endif %}
     </div>
 </div> 
 {% endblock %}   
